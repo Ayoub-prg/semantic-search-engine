@@ -1,0 +1,10 @@
+# CMake
+build/
+cmake-build-*/
+
+# Compilation C++
+*.o
+*.out
+
+# macOS
+.DS_Store
